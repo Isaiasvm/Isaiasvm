@@ -1,6 +1,6 @@
 # Hola, soy Isaías 👋
 
-Desarrollador de software con experiencia en proyectos **Full-Stack**, aplicaciones de escritorio en **Java** y desarrollo móvil en **Kotlin**. Aquí puedes ver algunos de mis proyectos personales y en equipo.
+Desarrollador de software con experiencia en proyectos **Full-Stack (C#, JavaScript, HTML/CSS)**, aplicaciones de escritorio en **Java** y desarrollo móvil en **Kotlin**. Aquí puedes ver algunos de mis proyectos personales y en equipo.
 
 ## 🚀 Proyectos destacados
 
@@ -23,7 +23,7 @@ Aplicación desarrollada en equipo (3 personas) con interfaz gráfica, gestión 
 
 ## Hi, I'm Isaías 👋
 
-Software developer with experience in **Full-Stack** web applications, **Java** desktop apps, and **Kotlin** mobile development. Here are some of my personal and team projects.
+Software developer with experience in **Full-Stack (C#, JavaScript, HTML/CSS)** web applications, **Java** desktop apps, and **Kotlin** mobile development. Here are some of my personal and team projects.
 
 ### 🚀 Featured Projects
 
